@@ -96,6 +96,7 @@ export const RECIPES = [
       grind: 'Médium (11 clics FM grinder)',
       equipment: 'Solo Dripper (Jackie Tran)',
     },
+    grindµm: 750,
     steps: [
       { time: 'Avant', instruction: 'Préchauffer le brewer avec 80 g d\'eau à 96°C. Préchauffer le bec de la bouilloire.' },
       { time: '0:00',  instruction: 'Verser 30 g à 96°C en 3 cercles antihoraires sur ~6 secondes.' },
@@ -120,6 +121,7 @@ export const RECIPES = [
       grind: 'Grossière',
       totalTime: '~3:30',
     },
+    grindµm: 900,
     steps: [
       { time: '0:00', instruction: '1re verse (40%) : 60 g — contrôle de l\'acidité/sucrosité.' },
       { time: '0:45', instruction: '2e verse (40%) : 60 g.' },
@@ -144,6 +146,7 @@ export const RECIPES = [
       grind: 'Médium-fine',
       totalTime: '~3:30',
     },
+    grindµm: 650,
     steps: [
       { time: '0:00', instruction: 'Bloom : 60 g d\'eau. Tourbillonner.' },
       { time: '0:45', instruction: 'Verser jusqu\'à 300 g en 30 secondes.' },
@@ -168,6 +171,7 @@ export const RECIPES = [
       temperature: '93°C → 70°C',
       grind: 'Médium-grossière',
     },
+    grindµm: 820,
     steps: [
       { time: '0:00', instruction: 'Switch ouvert. Verser 60 g à 93°C.' },
       { time: '0:30', instruction: 'Switch ouvert. Verser 60 g à 93°C.' },
@@ -213,6 +217,7 @@ export const RECIPES = [
       grind: 'Médium-fine',
       totalTime: '~4:10',
     },
+    grindµm: 700,
     steps: [
       { time: '0:00', instruction: 'Rincer le filtre épais (côté triple vers le bec). Verser 60–90 g pour le bloom.' },
       { time: '0:10', instruction: 'Remuer pour mouiller tous les grains.' },
@@ -240,6 +245,7 @@ export const RECIPES = [
       grind: 'Médium-grossière',
       totalTime: '~10:00',
     },
+    grindµm: 900,
     steps: [
       { time: '0:00', instruction: 'Verser 500 g d\'eau en 10–15 secondes.' },
       { time: '4:00', instruction: 'Briser la croûte avec une cuillère.' },
@@ -312,6 +318,7 @@ export const RECIPES = [
       grind: 'Fin côté médium',
       totalTime: '~3:25',
     },
+    grindµm: 480,
     steps: [
       { time: 'Avant', instruction: 'Position normale. Pas de rinçage ni préchauffage.' },
       { time: '0:00', instruction: '11 g de café + 200 g d\'eau bouillante.' },
@@ -337,6 +344,7 @@ export const RECIPES = [
       grind: 'Médium',
       totalTime: '4–8 min',
     },
+    grindµm: 700,
     steps: [
       { time: 'Avant', instruction: 'Utiliser une machine certifiée SCA (Technivorm Moccamaster, Breville Precision Brewer, Fellow Aiden).' },
       { time: 'Mesure', instruction: 'Peser systématiquement café et eau.' },
@@ -362,6 +370,7 @@ export const RECIPES = [
       grind: 'Médium',
       totalTime: '~3:00',
     },
+    grindµm: 750,
     steps: [
       { time: 'Avant', instruction: 'Rincer le filtre. Aplatir le lit de 20 g.' },
       { time: '0:00', instruction: 'Bloom : 60 g d\'eau en cercles. Rao spin.' },
@@ -439,6 +448,7 @@ export const RECIPES = [
       equipment: 'Filtre tissu (cloth) recommandé',
       totalTime: '60–90 sec infusion',
     },
+    grindµm: 550,
     steps: [
       { time: 'Étape 1', instruction: 'Tremper le filtre tissu dans l\'eau chaude. L\'installer dans la chambre haute.' },
       { time: 'Étape 2', instruction: '300 g d\'eau préchauffée dans la chambre basse. Allumer le brûleur.' },
@@ -466,6 +476,7 @@ export const RECIPES = [
       grind: 'Grossière',
       totalTime: '12–16h au frigo (max 24h)',
     },
+    grindµm: 1050,
     steps: [
       { time: 'Étape 1', instruction: 'Moudre grossièrement. Verser dans un bocal ou Hario Mizudashi.' },
       { time: 'Étape 2', instruction: 'Ajouter 1 litre d\'eau froide filtrée. Remuer.' },
@@ -488,6 +499,7 @@ export const RECIPES = [
       temperature: '95°C',
       grind: 'Légèrement plus fine',
     },
+    grindµm: 600,
     steps: [
       { time: 'Avant', instruction: '250 g de glaçons dans le serveur sous V60/Chemex.' },
       { time: '0:00', instruction: 'Brasser normalement avec 250 g d\'eau chaude.' },
@@ -510,6 +522,7 @@ export const RECIPES = [
       grind: 'Ultra-fine (poudre, finer than espresso)',
       equipment: 'Cezve / Ibrik en cuivre',
     },
+    grindµm: 100,
     steps: [
       { time: 'Étape 1', instruction: 'Mesurer l\'eau avec la tasse de service. Verser dans le cezve.' },
       { time: 'Étape 2', instruction: 'Ajouter le café ultra-moulu (et le sucre si désiré — ne pas sucrer après).' },
